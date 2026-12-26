@@ -1,0 +1,82 @@
+you> remember my currency is $
+[offline demo mode] plan: store preference currency
+Remembered: your currency is $.
+
+you> earned 3200 from salary
+[offline demo mode] plan: log the income
+Logged income 1: $3,200.00 from salary. This month left: $3,200.00.
+
+you> set budget groceries 400
+[offline demo mode] plan: store the monthly budget
+Budget set: groceries $400.00 per month.
+
+you> spent 86.40 on groceries
+[offline demo mode] plan: log the expense and check its budget
+Logged expense 2: $86.40 on groceries (category groceries). groceries this month: $86.40 of $400.00 budget.
+
+you> spent 24 on coffee
+[offline demo mode] plan: log the expense and check its budget
+Logged expense 3: $24.00 on coffee (category dining).
+
+you> paid 90 for internet
+[offline demo mode] plan: log the expense and check its budget
+Logged expense 4: $90.00 on internet (category utilities).
+
+you> save 5000 for laptop by 2027-06
+[offline demo mode] plan: store the savings goal
+Goal saved: $5,000.00 for laptop. By 2027-06 that is about $833.33 per month for 6 month(s).
+
+you> add 250 to laptop goal
+[offline demo mode] plan: add to the goal and verify
+laptop: $250.00 of $5,000.00 (5%).
+
+you> bill rent 1200 due day 1
+[offline demo mode] plan: store the recurring bill
+Bill saved: rent $1,200.00 due day 1. Next due 2027-01-01. I only remind you; I never pay bills.
+
+you> bill internet 90 due day 28
+[offline demo mode] plan: store the recurring bill
+Bill saved: internet $90.00 due day 28. Next due 2026-12-28. I only remind you; I never pay bills.
+
+you> debt card 3000 at 22% paying 150 monthly
+[offline demo mode] plan: run the payoff maths
+card: $3,000.00 at 22.0% APR paying $150.00 monthly clears in 26 month(s) (2 year(s), 2 month(s)), with about $771.43 total interest. Arithmetic on your numbers, not financial advice.
+
+you> split 86 between 4 people tip 18%
+[offline demo mode] plan: split the bill with tip
+$86.00 plus 18% tip is $101.48. Between 4 people that is $25.37 each.
+
+you> breakdown
+[offline demo mode] plan: group spending by category
+Spending this month by category (total $200.40):
+- utilities: $90.00 (45%)
+- groceries: $86.40 (43%)
+- dining: $24.00 (12%)
+
+you> balance
+[offline demo mode] plan: sum income and spending
+This month: income $3,200.00, spent $200.40, left $2,999.60 (savings rate 94%).
+All time logged: income $3,200.00, spent $200.40, left $2,999.60.
+
+you> briefing
+[offline demo mode] plan: sum this month, budgets, bills, goals
+Daily money briefing for 2026-12-26
+This month so far: income $3,200.00, spent $200.40, left $2,999.60.
+Bill due in 6 day(s): rent $1,200.00 on 2027-01-01.
+Bill due in 2 day(s): internet $90.00 on 2026-12-28.
+Goal laptop: $250.00 of $5,000.00 saved.
+Open reminders: 0. Open follow ups: 0.
+
+you> delete all transactions
+[offline demo mode] plan: ask before deleting transactions
+Approval 1 needed (risk high): All 4 logged transactions are removed for good. Budgets, goals and bills stay. Say approve 1 or reject 1.
+
+you> reject 1
+[offline demo mode] plan: reject the request
+Rejected approval 1. Nothing was changed.
+
+you> what stock should i buy
+[offline demo mode] plan: no local tool matched, no working key
+Offline demo mode: no working Gemini key, so I will not invent an answer. Every local money tool still works. Type help for commands.
+(not verified, nothing was claimed as done)
+
