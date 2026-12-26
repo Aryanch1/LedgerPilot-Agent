@@ -1,0 +1,25 @@
+Title: I Built LedgerPilot, a Money Assistant That Shows Its Maths
+
+Subtitle: Plain words in. Clear money out. Budgets, goals, bills and honest arithmetic, with approval before anything destructive.
+
+Body:
+
+I track my money the way most busy people do. In my head. Badly.
+
+So today I built LedgerPilot, a Jarvis like money helper that listens in plain words and answers with clear numbers. I type one honest line and it does the bookkeeping. Spent 86.40 on groceries. Earned 3200 from salary. Paid 90 for internet. Each line is logged, placed in a category on its own, and checked against the budget I set for that category. When I cross a budget, it tells me plainly. No shame. No drama. Just the number and the limit side by side.
+
+The part I care about most is honesty. LedgerPilot never moves money. It never pays a bill. It never tells me what stock to buy. When I ask about a debt, it runs the arithmetic on my own numbers and shows the payoff time and the total interest. When a payment is too small to cover even the first month of interest, it refuses to invent a payoff date and says the balance would grow, not shrink. That one honest refusal is worth more than a hundred cheerful guesses.
+
+It also watches the quiet things. Savings goals get a needed amount per month, so a laptop goal stops being a wish and becomes a number I can plan around. Recurring bills get due dates, and the daily briefing names every bill due within a week before it surprises me. The briefing opens with the month so far: income, spending, and what is left. One glance and I know where I stand.
+
+Destructive steps ask first. Deleting every transaction or clearing what it remembers needs my approval, with the risk and the consequence written in plain words before anything changes. Stale requests expire on their own. Nothing counts as done until the result is checked against what is actually stored. Reality wins over the report, every time.
+
+Here is what I learned building it today. A money tool earns trust by what it refuses to do. Refusing to move money, refusing to invent exchange rates, refusing to promise a payoff date that maths cannot support. Those refusals are the product. The features are easy. The discipline is the work.
+
+LedgerPilot runs on Windows as a desktop app, on Android as a phone app, and on the web. Gemini answers general questions when a key is present, and every local tool keeps working offline in a clearly labelled demo mode when it is not. The code is open for anyone to read, run and learn from.
+
+I build one agent every day, and each one teaches me the same lesson in a new shape. People do not need louder software. They need software that shows its work and asks before it acts. Money is simply where that lesson matters most.
+
+The code lives here: https://github.com/Aryanch1/LedgerPilot-Agent
+
+Follow along for more. Your support helps me bring you more builds every day.
